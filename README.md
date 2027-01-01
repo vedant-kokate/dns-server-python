@@ -1,5 +1,3 @@
-[![progress-banner](https://backend.codecrafters.io/progress/dns-server/42ceddc4-4f13-4b63-b8d6-275da5905642)](https://app.codecrafters.io/users/vedant-kokate?r=2qF)
-
 # Forwarding DNS server in Python
 
 A forwarding DNS server in about 100 lines of Python, using only the standard library. It works on raw bytes: there is no DNS library and no packet classes, just offsets into the UDP payload. It accepts queries on port 2053, sends each question to an upstream resolver, and puts the answers back together into one reply.
@@ -42,3 +40,5 @@ Requires [uv](https://docs.astral.sh/uv/) and Python 3.14 or newer (see `pyproje
 ```sh
 ./your_program.sh --resolver 8.8.8.8:53
 ```
+
+[![progress-banner](https://backend.codecrafters.io/progress/dns-server/42ceddc4-4f13-4b63-b8d6-275da5905642)](https://app.codecrafters.io/users/vedant-kokate?r=2qF)
